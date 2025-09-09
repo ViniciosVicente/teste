@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PWA Teste</title>
+   
+  <!-- Ícone para a aba -->
+  <link rel="icon" href="/icons/praxis.png" type="image/png">
+
+  <!-- Manifest -->
+  <link rel="manifest" href="/manifest.json">
+
+  <!-- Cor da barra do navegador -->
+  <meta name="theme-color" content="#0d6efd">
+</head>
+<body>
+  <h1>🚀 Meu PWA Teste!</h1>
+  <p>Se você está vendo isso, o PWA já está rodando.</p>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('service-worker.js')
+        .then(() => console.log('✅ Service Worker registrado'))
+        .catch(err => console.error('❌ Erro no SW:', err));
+    }
+  </script>
+</body>
+</html>
