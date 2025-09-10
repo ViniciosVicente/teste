@@ -1,4 +1,4 @@
-const CACHE_NAME = "pwa-teste-v8";
+const CACHE_NAME = "pwa-teste-v9";
 const FILES_TO_CACHE = [
   "./",
   "manifest.json",
