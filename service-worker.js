@@ -1,12 +1,14 @@
-const CACHE_NAME = "pwa-teste-v9";
+const CACHE_NAME = "pwa-teste";
 const FILES_TO_CACHE = [
-  "./",
-  "manifest.json",
-  "/icons/Cdemu_192x192.png",
-  "/icons/Icon_Pinguin_1_512x512.png"
+  "/",
+  "/assets/pwa/manifest.json",
+  "/assets/img/icons/android-192.png",
+  "/assets/img/icons/android-512.png",
+  "/assets/img/icons/ios-192.png",
+  "/assets/img/icons/ios-512.png"
 ];
 
-// Instala e faz cache inicial
+// Instala e faz cache iniciala
 self.addEventListener("install", (event) => {
   console.log("Service Worker: Instalando...");
   event.waitUntil(

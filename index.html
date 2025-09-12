@@ -1,29 +1,64 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PWA Teste</title>
-   
-  <!-- Ícone para a aba -->
-  <link rel="icon" href="/icons/praxis.png" type="image/png">
-
-  <!-- Manifest -->
+  <title>Document</title>
   <link rel="manifest" href="/manifest.json">
-
-  <!-- Cor da barra do navegador -->
-  <meta name="theme-color" content="#0d6efd">
+  <link rel="icon" href="/icons/praxis.png" type="image/png">
+  
 </head>
 <body>
-  <h1>🚀 Meu PWA Teste!</h1>
-  <p>Se você está vendo isso, o PWA já está rodando.</p>
+  
+  <p>
+    BOM DIA 
+    APP funcion
+  </p>
+  <h1> Teste Teste</h1>
+  
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      text-align: center;
+    }
+    .btn-download {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #110a10;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-bottom: 15px;
+    }
+    .btn-download:hover {
+      background: #0056b3;
+    }
+    iframe {
+      border: none;
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+  
+   <a href="/icons/ficha-de-acompanhamento-infantil (1).pdf" download class="btn-download"></a>
 
-  <script>
+  <iframe src="/icons/ficha-de-acompanhamento-infantil (1).pdf" width="100%" height="600px"></iframe>
+
+
+
+<script>
     if ('serviceWorker' in navigator) {
       navigator.serviceWorker.register('service-worker.js')
         .then(() => console.log('✅ Service Worker registrado'))
         .catch(err => console.error('❌ Erro no SW:', err));
     }
   </script>
+    
+<script>
+
+
+</script>
+  
 </body>
 </html>
